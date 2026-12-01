@@ -1,0 +1,2 @@
+# Preserve the archived SHA-256 of the executed source across Git checkouts.
+src/*.py text eol=lf

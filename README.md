@@ -14,6 +14,8 @@ The three algorithms and simulator were implemented independently from v2. The a
 
 Use Python 3.11.6. The optional Modal runner is documented separately.
 
+The v1.0.0 verifier checks executed source hashes byte for byte. On Windows, use the release ZIP or clone with `git -c core.autocrlf=false clone --branch v1.0.0 https://github.com/KaiDecker/corectron-reproduction` to preserve the recorded line endings.
+
 ```sh
 python -m pip install -r requirements.txt
 python verify_release.py

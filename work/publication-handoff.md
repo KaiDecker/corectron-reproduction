@@ -1,0 +1,12 @@
+# Publication and competition handoff
+
+The original formal results were frozen. The publication check used a clean CPython 3.11.6 environment. All four correctness groups passed. The release verifier recomputed the summary from 210 archived runs and replayed the first 250 rounds of seed 0 independently for every method–coefficient pair, for 5,250 replayed rounds and zero maximum error. The public v1.0.0 tag checkout also passed when line endings were preserved. The first Windows checkout converted Python lines to CRLF and failed the byte-level hash check. The release notes record the byte-preserving clone command and main now fixes its source line endings. A download check matched every asset to GitHub's published SHA-256 digest and to the local file. [Release validation](../results/release-check.log) · [Third-party review](../THIRD_PARTY_NOTICES.md)
+
+| Target | Status |
+| --- | --- |
+| `KaiDecker/corectron-reproduction` on GitHub | Public v1.0.0 at commit `a62f3da4a23ea3cdbe01865d476b00c3e1ed5d69`. [Release](https://github.com/KaiDecker/corectron-reproduction/releases/tag/v1.0.0) |
+| `KaiDecker/corectron-reproduction` on Hugging Face | Static Space tree built with paper title, plots, code, logs and result archives. The verified HTTPS connection to the Hub failed certificate validation on Windows and WSL. The browser bridge also failed to open a tab. [Ready-to-upload bundle](https://github.com/KaiDecker/corectron-reproduction/releases/download/v1.0.0/corectron-reproduction-space.zip) |
+| `KaiDecker/corectron-reproduction-agent-trace` on Hugging Face | Eight sanitized JSONL records, a dataset card and MIT license are ready. Upload is blocked by the same connection failure. [Ready-to-upload bundle](https://github.com/KaiDecker/corectron-reproduction/releases/download/v1.0.0/corectron-reproduction-dataset.zip) |
+| Modal award | CPU command and budget documented, CLI entry point loaded, and Linux dependencies resolved. A profile and confirmed credit coverage are required to run it. [Modal preparation](../MODAL_REPRODUCTION.md) |
+| Competition submission | Matched the official CoRectron claim in the organizer's dataset. Submission form URL and detailed award requirements were TBD on December 1, 2026. Published rules list December 13 as the deadline. [Submission worksheet](../SUBMISSION.md) |
+| RL environment | Audit delivered. Harbor fits file- and verifier-based scientific reproduction. OpenEnv fits sequential action-only interaction. Final choice and implementation wait for GenPQR. [Feasibility](../RL_ENV_FEASIBILITY.md) |

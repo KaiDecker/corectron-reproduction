@@ -17,3 +17,5 @@ The correctness suite, five timing pilot configurations, and all 210 formal runs
 ## Publication and competition preparation
 
 Publish the frozen evidence under the standardized GitHub and Hugging Face names. Use the archived data and a 250-round seed-0 prefix replay across all 21 configurations for a clean-environment check. The published results come from the original local formal campaign. Modal acceptance requires verified account credit and zero additional personal cost. The RL audit is complete. Environment implementation and the final format decision wait for GenPQR. [Submission worksheet](SUBMISSION.md) · [Clean-environment validation](results/release-check.log) · [RL feasibility](RL_ENV_FEASIBILITY.md)
+
+GitHub publication and archive verification are complete. The release's tag checkout passes when source line endings are preserved. Pending tasks are authenticated Hub uploads, Modal evidence after credit confirmation, and submission once the organizer opens the form. [Publication handoff](work/publication-handoff.md)

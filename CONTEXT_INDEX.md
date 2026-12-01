@@ -10,3 +10,4 @@
 - [Convergence plot](results/figure1_linear/convergence.png), [coefficient sweep plot](results/figure1_linear/coefficient_sweep.png), [formal run log](results/figure1-linear.log), and [archived author result check](results/author-reference-check.log).
 - [End-to-end runner](reproduce.py), [release verifier](verify_release.py), [clean-environment log](results/release-check.log), and [license review](THIRD_PARTY_NOTICES.md).
 - [Competition worksheet](SUBMISSION.md), [Modal preparation](MODAL_REPRODUCTION.md), and [RL environment feasibility](RL_ENV_FEASIBILITY.md).
+- [Publication handoff](work/publication-handoff.md) and [public release](https://github.com/KaiDecker/corectron-reproduction/releases/tag/v1.0.0).
