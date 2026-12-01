@@ -1,0 +1,50 @@
+[
+  {
+    "object_id": "ap-PXXxwnRn8YgvjOcf3fBfRg",
+    "description": "corectron-reproduction",
+    "environment": "main",
+    "interval_start": "2026-12-01T00:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00001110"
+  },
+  {
+    "object_id": "ap-PXXxwnRn8YgvjOcf3fBfRg",
+    "description": "corectron-reproduction",
+    "environment": "main",
+    "interval_start": "2026-12-01T00:00:00",
+    "resource": "Memory",
+    "cost": "0.00003786"
+  },
+  {
+    "object_id": "ap-PXXxwnRn8YgvjOcf3fBfRg",
+    "description": "corectron-reproduction",
+    "environment": "main",
+    "interval_start": "2026-12-01T00:00:00",
+    "resource": "CPU",
+    "cost": "0.00072235"
+  },
+  {
+    "object_id": "ap-jpqYHLfgM2NNtGxyPXWpXW",
+    "description": "corectron-reproduction",
+    "environment": "main",
+    "interval_start": "2026-12-01T00:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00022958"
+  },
+  {
+    "object_id": "ap-jpqYHLfgM2NNtGxyPXWpXW",
+    "description": "corectron-reproduction",
+    "environment": "main",
+    "interval_start": "2026-12-01T00:00:00",
+    "resource": "Memory",
+    "cost": "0.00029333"
+  },
+  {
+    "object_id": "ap-jpqYHLfgM2NNtGxyPXWpXW",
+    "description": "corectron-reproduction",
+    "environment": "main",
+    "interval_start": "2026-12-01T00:00:00",
+    "resource": "CPU",
+    "cost": "0.00347339"
+  }
+]

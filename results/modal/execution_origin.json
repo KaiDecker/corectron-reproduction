@@ -1,0 +1,14 @@
+{
+  "execution_origin": "Modal CPU",
+  "cpu_request": 4.0,
+  "memory_mib": 2048,
+  "timeout_seconds": 600,
+  "exit_code": 0,
+  "max_containers": 1,
+  "automatic_retries": 0,
+  "cpu_model": "unknown",
+  "architecture": "x86_64",
+  "affinity_logical_cpus": 20,
+  "function_call_id": "fc-01M8QZND86X868YE1N0RZ7KSC6",
+  "reproduction_elapsed_seconds": 59.870392333
+}

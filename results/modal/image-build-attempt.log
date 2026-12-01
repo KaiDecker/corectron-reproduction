@@ -1,0 +1,12 @@
+✓ Initialized. View run at
+https://modal.com/apps/a2280203395/main/ap-WVgl56oYxR4Rte0krZRrSI
+Building image im-7PkVaZTTRqBIY4x61LCD57
+
+=> Step 0: FROM python:3.11.6-slim-trixie
+time="2026-12-01T04:57:36Z" level=fatal msg="initializing source docker://python:3.11.6-slim-trixie: reading manifest 3.11.6-slim-trixie in docker.io/library/python: manifest unknown"
+Terminating task due to error: command skopeo copy docker://python:3.11.6-slim-trixie oci:... had exit status: 2
+Runner failed with exit code: -1
+Stopping app - uncaught exception raised locally: ImageBuildError('Image build for im-7PkVaZTTRqBIY4x61LCD57 failed.\nView the build logs:\n  modal image logs im-7PkVaZTTRqBIY4x61LCD57').
+Error: Image build for im-7PkVaZTTRqBIY4x61LCD57 failed.
+View the build logs:
+  modal image logs im-7PkVaZTTRqBIY4x61LCD57

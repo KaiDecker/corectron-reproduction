@@ -1,0 +1,5 @@
+Validated 210 runs and 2100000 rounds with ten shared input hashes.
+CoRectron-L: c=0.001, mean=6.351418816 95% CI=[6.104059, 6.598779]
+ONS: c=0.1, mean=15.336033271 95% CI=[15.111983, 15.560083]
+OGD: c=1, mean=15.403587933 95% CI=[15.219372, 15.587804]
+Verdict=Verified; ratios={'ONS': np.float64(0.41415004153907886), 'OGD': np.float64(0.4123337266427019)}; CoRectron-L/ONS CI overlap=False

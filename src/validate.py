@@ -9,7 +9,6 @@ from .linear_env import ACTION_SCALE, D, M, N, P, LinearSequence, clip_context, 
 
 import numpy as np
 from numpy.testing import assert_allclose, assert_array_equal
-from scipy.optimize import minimize
 
 
 class CorrectnessChecks(unittest.TestCase):
@@ -72,7 +71,7 @@ class CorrectnessChecks(unittest.TestCase):
         assert np.all(np.diff(curve) >= -1e-14)
         assert_allclose(curve[-1], regret_from_residuals, atol=1e-12)
 
-    def test_mahalanobis_against_constructed_kkt_and_slsqp(self):
+    def test_mahalanobis_against_constructed_kkt_and_direct_solves(self):
         rng = np.random.default_rng(731)
         max_stationarity = max_reference_error = max_norm_error = 0.0
         for dimension in (2, 7, D):
@@ -93,24 +92,22 @@ class CorrectnessChecks(unittest.TestCase):
                 assert stationarity < 1e-10
                 max_stationarity = max(max_stationarity, stationarity)
                 max_norm_error = max(max_norm_error, abs(np.linalg.norm(result) - 1))
-                if dimension == D:
-                    continue
-
-                def objective(point):
-                    error = point - candidate
-                    return float(error @ metric @ error / 2.0)
-
-                reference = minimize(lambda point: objective(point) / condition, inside, method="SLSQP",
-                                     jac=lambda point: metric @ (point - candidate) / condition,
-                                     constraints=dict(type="ineq", fun=lambda point: 1.0 - point @ point,
-                                                      jac=lambda point: -2.0 * point),
-                                     options=dict(ftol=1e-12, maxiter=300))
-                assert reference.success, reference.message
-                assert_allclose(reference.x, result, atol=2e-6)
-                assert_allclose(objective(reference.x), objective(result), atol=1e-9)
-                max_reference_error = max(max_reference_error, np.linalg.norm(reference.x - result))
+                # Independent reference without the production eigensolver or root finder.
+                rhs = metric @ candidate
+                identity = np.eye(dimension)
+                low, high = 0.0, np.linalg.norm(rhs)
+                for _ in range(54):
+                    midpoint = (low + high) / 2
+                    trial = np.linalg.solve(metric + midpoint * identity, rhs)
+                    if np.linalg.norm(trial) > 1.0:
+                        low = midpoint
+                    else:
+                        high = midpoint
+                reference = np.linalg.solve(metric + high * identity, rhs)
+                assert_allclose(reference, result, rtol=0, atol=1e-11)
+                max_reference_error = max(max_reference_error, np.linalg.norm(reference - result))
         print(f"Mahalanobis max KKT residual={max_stationarity:.3e}, norm error={max_norm_error:.3e}, "
-              f"SLSQP point distance={max_reference_error:.3e}", flush=True)
+              f"direct-solve point distance={max_reference_error:.3e}", flush=True)
 
     def test_learner_updates_against_direct_solves(self):
         sequence = LinearSequence(0, 200)

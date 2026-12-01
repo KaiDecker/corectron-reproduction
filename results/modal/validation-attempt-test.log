@@ -1,0 +1,18 @@
+Numerical libraries: [{'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 1, 'prefix': 'libscipy_openblas', 'version': '0.3.31.dev', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}, {'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 1, 'prefix': 'libscipy_openblas', 'version': '0.3.30', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}]
+test_action_oracle_and_diameter (__main__.CorrectnessChecks.test_action_oracle_and_diameter) ... ok
+test_generation_lifting_and_regret (__main__.CorrectnessChecks.test_generation_lifting_and_regret) ... ok
+test_learner_updates_against_direct_solves (__main__.CorrectnessChecks.test_learner_updates_against_direct_solves) ... ok
+test_mahalanobis_against_constructed_kkt_and_slsqp (__main__.CorrectnessChecks.test_mahalanobis_against_constructed_kkt_and_slsqp) ... FAIL
+
+======================================================================
+FAIL: test_mahalanobis_against_constructed_kkt_and_slsqp (__main__.CorrectnessChecks.test_mahalanobis_against_constructed_kkt_and_slsqp)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/reproduction/src/validate.py", line 108, in test_mahalanobis_against_constructed_kkt_and_slsqp
+    assert reference.success, reference.message
+AssertionError: Positive directional derivative for linesearch
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.614s
+
+FAILED (failures=1)

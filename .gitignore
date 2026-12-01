@@ -17,4 +17,5 @@ results/*
 !results/figure1-analysis.log
 !results/author-reference-check.log
 !results/release-check.log
+!results/modal/
 .env*

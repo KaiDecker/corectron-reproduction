@@ -45,7 +45,7 @@
   </header>
   <section aria-labelledby="regret">
     <h2 id="regret">Final cumulative regret</h2>
-    <p>210 formal runs · 2,100,000 decisions · 38.1 seconds elapsed on local CPU · zero incremental spend</p>
+    <p>210 formal runs · 2,100,000 decisions · 38.1 seconds elapsed on the original local CPU run</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">Method</th><th scope="col">Best <i>c</i></th><th scope="col">Paper</th><th scope="col">Reproduced</th><th scope="col">95% Student-t interval</th></tr></thead>
@@ -59,6 +59,12 @@
     <figure><img src="results/figure1_linear/convergence.png" alt="Cumulative regret curves and confidence bands for the three selected configurations"><figcaption>Mean regret at each selected coefficient. Bands are pointwise over the ten matched seeds.</figcaption></figure>
     <figure><img src="results/figure1_linear/coefficient_sweep.png" alt="Seven-coefficient sweep of final regret, runtime and ONS projection activity"><figcaption>The seven-point sweep includes the two ONS coefficients at which active projections were observed.</figcaption></figure>
     <p>All three learners and the simulator were implemented independently from v2. The public author repository supplied seeds, draw order and tie-breaking. Across 30 selected per-seed values, the largest absolute difference from the author archive was 7.11 × 10<sup>−15</sup>. This is computational reproducibility on the published protocol. Generalization to fresh seeds has yet to be tested.</p>
+  </section>
+  <section aria-labelledby="modal-reproduction">
+    <h2 id="modal-reproduction">Modal CPU reproduction</h2>
+    <p><strong>Verified.</strong> One temporary Modal CPU container executed 210 fresh runs and 2,100,000 decisions in 53.281 seconds of formal campaign time. The three selected means and their confidence intervals matched the local run. Modal reported $0 billed, and the workspace container list was empty after completion.</p>
+    <p>App ID <code>ap-jpqYHLfgM2NNtGxyPXWpXW</code></p>
+    <p><a href="results/modal/README.md">Cloud report</a> · <a href="results/modal/corectron-modal-results.zip">Original Modal archive</a> · <a href="results/modal/figure1_linear/seed_results.csv">Per-seed results</a> · <a href="results/modal/figure1_linear/coefficient_sweep.png">Coefficient sweep</a> · <a href="results/modal/app.log">Modal App log</a></p>
   </section>
   <section aria-labelledby="evidence">
     <h2 id="evidence">Reproduction materials</h2>
