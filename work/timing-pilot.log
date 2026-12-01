@@ -1,0 +1,8 @@
+stage=pilot start=2026-12-01T09:27:29+08:00 workers=1 runs=5
+seed=0 method=CoRectron-L c=0.001 rounds=10000 regret=6.435308140 wall_s=0.0791 cpu_s=0.0000 projections=0 projection_s=0.0000
+seed=0 method=ONS c=0.001 rounds=10000 regret=404.649654250 wall_s=5.8237 cpu_s=1.1719 projections=8591 projection_s=5.3217
+seed=0 method=ONS c=0.01 rounds=10000 regret=45.619336774 wall_s=2.5861 cpu_s=0.4844 projections=3824 projection_s=2.3121
+seed=0 method=ONS c=0.1 rounds=10000 regret=15.807708944 wall_s=0.1330 cpu_s=0.0156 projections=0 projection_s=0.0000
+seed=0 method=OGD c=1 rounds=10000 regret=15.762554060 wall_s=0.0612 cpu_s=0.0000 projections=0 projection_s=0.0000
+seed=0 status=complete SHA256=876ab992b8b62091d456a4e92edfac245634436bcd74a0f5b53b3363da37394f
+stage=pilot status=complete runs=5 rounds=50000 elapsed_s=8.876

@@ -1,0 +1,11 @@
+Numerical libraries: [{'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 1, 'prefix': 'libscipy_openblas', 'version': '0.3.31.dev', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}, {'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 1, 'prefix': 'libscipy_openblas', 'version': '0.3.30', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}]
+test_action_oracle_and_diameter (__main__.CorrectnessChecks.test_action_oracle_and_diameter) ... ok
+test_generation_lifting_and_regret (__main__.CorrectnessChecks.test_generation_lifting_and_regret) ... ok
+test_learner_updates_against_direct_solves (__main__.CorrectnessChecks.test_learner_updates_against_direct_solves) ... ok
+Mahalanobis max KKT residual=6.223e-13, norm error=8.882e-16, SLSQP point distance=3.629e-08
+test_mahalanobis_against_constructed_kkt_and_slsqp (__main__.CorrectnessChecks.test_mahalanobis_against_constructed_kkt_and_slsqp) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.504s
+
+OK

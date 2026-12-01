@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Projection-Free Algorithm for Contextual Recommendation with Logarithmic Regret and Robustness</title>
+  <style>
+    :root { color-scheme: light; --ink: #17262e; --muted: #425a63; --line: #cad9d9; --accent: #006b65; background: #f5f8f7; color: var(--ink); font: 16px/1.6 "Instrument Sans", "Segoe UI", sans-serif; }
+    body { margin: 0; }
+    main { max-width: 64rem; margin: 0 auto; padding: clamp(1.1rem, 5vw, 4.5rem); }
+    header { border-top: 5px solid var(--accent); padding-top: 1.5rem; }
+    h1 { font-size: clamp(1.8rem, 4.2vw, 3.4rem); line-height: 1.12; letter-spacing: -.035em; margin: .8rem 0 1.1rem; max-width: 24ch; }
+    h2 { margin: 0 0 .55rem; font-size: 1.5rem; }
+    h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+    p { max-width: 77ch; margin: .55rem 0; }
+    a { color: #005e61; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #006b65; outline-offset: 4px; }
+    nav { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; margin: 1.1rem 0; }
+    .verdict { color: var(--accent); font-weight: 700; }
+    section { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1.5rem; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; border-bottom: 1px solid var(--line); padding: .55rem .65rem; }
+    th { background: #e7efed; }
+    figure { margin: 1rem 0 1.4rem; }
+    img { width: 100%; height: auto; display: block; background: white; border: 1px solid var(--line); border-radius: .3rem; box-sizing: border-box; }
+    figcaption { margin-top: .45rem; color: var(--muted); }
+    .evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+    .evidence article { background: white; border: 1px solid var(--line); padding: .9rem 1.1rem; }
+    ul { margin: .45rem 0; padding-left: 1.2rem; }
+    pre { overflow: auto; background: #e7efed; padding: .9rem; border-radius: .3rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p>NeurIPS 2026 Reproduction Hackathon · Figure 1, left panel</p>
+    <h1>Simple Projection-Free Algorithm for Contextual Recommendation with Logarithmic Regret and Robustness</h1>
+    <p><span class="verdict">Verified.</span> CoRectron-L reached 41.42% of the best ONS regret and 41.23% of the best projected OGD regret. Its 95% confidence interval was disjoint from the ONS interval.</p>
+    <nav aria-label="Research links">
+      <a href="https://arxiv.org/html/2603.20826v2#A8.SS1">Paper v2</a>
+      <a href="https://github.com/KaiDecker/corectron-reproduction/releases/tag/v1.0.0">GitHub v1.0.0</a>
+      <a href="https://huggingface.co/datasets/KaiDecker/corectron-reproduction-agent-trace">Agent trace dataset</a>
+    </nav>
+  </header>
+  <section aria-labelledby="regret">
+    <h2 id="regret">Final cumulative regret</h2>
+    <p>210 formal runs · 2,100,000 decisions · 38.1 seconds elapsed on local CPU · zero incremental spend</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Method</th><th scope="col">Best <i>c</i></th><th scope="col">Paper</th><th scope="col">Reproduced</th><th scope="col">95% Student-t interval</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">CoRectron-L</th><td>0.001</td><td>6.351</td><td>6.351419</td><td>[6.104, 6.599]</td></tr>
+          <tr><th scope="row">ONS</th><td>0.1</td><td>15.34</td><td>15.336033</td><td>[15.112, 15.560]</td></tr>
+          <tr><th scope="row">Projected OGD</th><td>1</td><td>15.40</td><td>15.403588</td><td>[15.219, 15.588]</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure><img src="results/figure1_linear/convergence.png" alt="Cumulative regret curves and confidence bands for the three selected configurations"><figcaption>Mean regret at each selected coefficient. Bands are pointwise over the ten matched seeds.</figcaption></figure>
+    <figure><img src="results/figure1_linear/coefficient_sweep.png" alt="Seven-coefficient sweep of final regret, runtime and ONS projection activity"><figcaption>The seven-point sweep includes the two ONS coefficients at which active projections were observed.</figcaption></figure>
+    <p>All three learners and the simulator were implemented independently from v2. The public author repository supplied seeds, draw order and tie-breaking. Across 30 selected per-seed values, the largest absolute difference from the author archive was 7.11 × 10<sup>−15</sup>. This is computational reproducibility on the published protocol. Generalization to fresh seeds has yet to be tested.</p>
+  </section>
+  <section aria-labelledby="evidence">
+    <h2 id="evidence">Reproduction materials</h2>
+    <div class="evidence">
+      <article><h3>Results</h3><ul><li><a href="results/figure1_linear/seed_results.csv">All 210 runs</a></li><li><a href="results/figure1_linear/regret_traces.npz">Full regret traces</a></li><li><a href="results/figure1_linear/coefficient_summary.csv">Sweep statistics</a></li><li><a href="results/figure1_linear/paired_statistics.csv">Paired comparisons</a></li></ul></article>
+      <article><h3>Code and environment</h3><ul><li><a href="reproduce.py">Full-run entry point</a></li><li><a href="requirements.txt">Pinned packages</a></li><li><a href="src/validate.py">Numerical checks</a></li><li><a href="REPORT.md">English report</a></li></ul></article>
+      <article><h3>Logs and trace</h3><ul><li><a href="results/figure1-linear.log">Formal run log</a></li><li><a href="results/release-check.log">Clean-environment validation</a></li><li><a href="results/author-reference-check.log">Author-archive cross-check</a></li><li><a href="AGENT_TRACE.md">Sanitized agent trace</a></li></ul></article>
+    </div>
+    <pre><code>python -m pip install -r requirements.txt
+python verify_release.py
+python reproduce.py --output results/new_run</code></pre>
+    <p><a href="SUBMISSION.md">Competition worksheet</a> · <a href="MODAL_REPRODUCTION.md">Modal preparation</a> · <a href="RL_ENV_FEASIBILITY.md">RL feasibility</a> · <a href="THIRD_PARTY_NOTICES.md">Provenance and licenses</a></p>
+  </section>
+</main>
+</body>
+</html>

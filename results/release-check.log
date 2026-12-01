@@ -1,0 +1,27 @@
+3.11.6
+Numerical libraries: [{'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 1, 'prefix': 'libscipy_openblas', 'version': '0.3.31.dev', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}, {'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 1, 'prefix': 'libscipy_openblas', 'version': '0.3.30', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}]
+test_action_oracle_and_diameter (__main__.CorrectnessChecks.test_action_oracle_and_diameter) ... ok
+test_generation_lifting_and_regret (__main__.CorrectnessChecks.test_generation_lifting_and_regret) ... ok
+test_learner_updates_against_direct_solves (__main__.CorrectnessChecks.test_learner_updates_against_direct_solves) ... ok
+Mahalanobis max KKT residual=6.223e-13, norm error=8.882e-16, SLSQP point distance=3.629e-08
+test_mahalanobis_against_constructed_kkt_and_slsqp (__main__.CorrectnessChecks.test_mahalanobis_against_constructed_kkt_and_slsqp) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.591s
+
+OK
+SHA-256 regret_traces.npz 84b7526a3ae7151dfca9da3d25a702c8a15fa4db9b9702a85afb1eebb70a9532
+SHA-256 seed_results.csv 971fd439c3f989b77ab9b9a5db4234da9030b2dae82654c6180cff6d99a9d166
+SHA-256 run_metadata.json 03ce0835a4ca7cb9efb088c0a172b5438a511bd365c560ea5981ff7073314a56
+CoRectron-L c=0.001 regret=6.351419
+ONS c=0.1 regret=15.336033
+OGD c=1 regret=15.403588
+Archive verified: 210 runs, 2100000 decisions, ratios 0.41415004 and 0.41233373
+Clean replay: 21 configurations x 250 seed-0 rounds, max error 0
+Numerical libraries at one thread: 2
+Usage: python -m modal run modal_reproduction.py [OPTIONS]
+
+Options:
+  --output TEXT
+  --profile TEXT  Use this Modal profile for the command.
+  -h, --help      Show this message and exit.

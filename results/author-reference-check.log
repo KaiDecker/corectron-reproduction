@@ -1,0 +1,5 @@
+Publication archive commit: e67063dcf97c6871cea99905377372940558d590
+Measurement source commit: a369a9870fb4195fc9a622c603f7da5463d12fbe
+CoRectron-L: c=0.001, seeds=10, local_mean=6.35141881619648, archive_mean=6.35141881619648, max_abs_seed_difference=2.66453526e-15, SHA-256 verified=cddf13e4c192c8ea8ddf175cb6c0269a4aba53775327699bbbcea9550b4e15e9
+ONS: c=0.1, seeds=10, local_mean=15.3360332709206, archive_mean=15.3360332709206, max_abs_seed_difference=7.10542736e-15, SHA-256 verified=95279d9e1fd8f3d866e83580bcf6ce12cd83bee7df6a86bffde927804656913c
+OGD: c=1, seeds=10, local_mean=15.4035879332766, archive_mean=15.4035879332766, max_abs_seed_difference=5.32907052e-15, SHA-256 verified=8844f96c141ad7a817752bbe7c3371c64d740f2de8babd3399fac8f7fd4935fa

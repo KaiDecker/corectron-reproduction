@@ -1,0 +1,13 @@
+# Sanitized Agent Trace
+
+This public-facing record includes the research actions, inputs, verification outcomes, and deviations needed to audit the reproduction. Dates and timestamps use Asia/Shanghai.
+
+| Date and stage | Action | Recorded evidence |
+| --- | --- | --- |
+| Nov 30 · source review | Used the official user-supplied prompt as the acceptance standard. Checked v2 Sections 2–4, 5.2, 6 and Appendix H, and the 2025 ONS baseline. Located the author's later public code and saved its revision, random-stream protocol and tie rule. | [Research log](RESEARCH_LOG.md) |
+| Nov 30 · protocol and estimate | Fixed the exact Figure 1 Linear design, coefficient grid, same-seed inputs, timing pilot and decision rule. Estimated computation on the local CPU before any run. Wrote the first-pass independent simulator and learner updates. | [Experiment plan](EXPERIMENT_PLAN.md) · [Compute budget](COMPUTE_BUDGET.md) |
+| Nov 30 · pause | Saved the project state and stopped at the user's direction before validation and timing. | [Handoff](work/handoff-2026-11-30.md) |
+| Dec 1 · correctness | Added the runner and checked all three updates, the action/feedback protocol, regret and independent Mahalanobis solutions. An initial reference SLSQP line search failed. Rescaling its objective preserved the minimizer and resolved the failure. The four checks passed on the final runner. | [Validation log](work/validation.log) |
+| Dec 1, 09:27 · isolated pilot | Timed five 10,000-round configurations on seed 0. Quantified active projection time and logged the measured budget before starting the formal run. Moved the auxiliary process CPU timer to the complete round-loop scope because per-round timing was too coarse on Windows. | [Pilot log](work/timing-pilot.log) · [Compute budget](COMPUTE_BUDGET.md) |
+| Dec 1, 09:28 · formal sweep | Ran all 210 configurations with four local workers and one numerical-library thread per process. Logged each run and wrote all cumulative regret traces, times and projection counts. | [Formal log](results/figure1-linear.log) · [Run metadata](results/figure1_linear/run_metadata.json) |
+| Dec 1 · analysis | Checked coverage, matched sequence hashes and trace endpoints. Converted the overlap result to a native Python Boolean after the first reporting pass failed to serialize it. Regenerated the figures and tables from the completed formal data. Cross-checked selected per-seed regret against checksum-verified author summaries and applied the official decision rule. | [Analysis log](results/figure1-analysis.log) · [Author-reference check](results/author-reference-check.log) · [English report](REPORT.md) |

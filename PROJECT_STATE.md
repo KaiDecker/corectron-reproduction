@@ -1,0 +1,9 @@
+# CoRectron reproduction
+
+Current milestone is the independent full-scale reproduction of the arXiv v2 Figure 1 Linear optimal-feedback claim. The official prompt and final user protocol are reflected in [Experiment plan](EXPERIMENT_PLAN.md). The public author repository located during source investigation provides seeds, random generation and tie-breaking details.
+
+Local CPU and zero incremental cost. The environment is a research simulation for this claim.
+
+The Figure 1 Linear milestone completed on 2026-12-01. The official claim was verified in all 210 formal runs. CoRectron-L's best mean was 6.351419 versus 15.336033 for ONS and 15.403588 for projected OGD. Both ratios were below 0.5, and the CoRectron-L and ONS 95% intervals were disjoint. See [English report](REPORT.md) and [Current task](CURRENT_TASK.md). Future RL environment work is outside this milestone.
+
+The publication milestone preserves the measured local evidence and distinguishes computational reproducibility from evaluation on fresh seeds. Competition materials are in [Submission worksheet](SUBMISSION.md), [Modal preparation](MODAL_REPRODUCTION.md), and [RL feasibility](RL_ENV_FEASIBILITY.md).
