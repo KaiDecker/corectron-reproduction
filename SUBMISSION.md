@@ -8,6 +8,9 @@
 | Scale | 210 runs and 2,100,000 decisions across 3 methods, 7 coefficients and 10 matched seeds |
 | Result | 6.351419 CoRectron-L, 15.336033 ONS, 15.403588 projected OGD |
 | Compute | Intel i5-13400F, Windows, four CPU seed workers, one BLAS thread per worker, 38.1 s formal elapsed, zero incremental spend |
+| GitHub release | [corectron-reproduction v1.0.0](https://github.com/KaiDecker/corectron-reproduction/releases/tag/v1.0.0) |
+| Public Static Space | [KaiDecker/corectron-reproduction](https://huggingface.co/spaces/KaiDecker/corectron-reproduction) · [Live report](https://kaidecker-corectron-reproduction.static.hf.space/) |
+| Public Agent Trace Dataset | [KaiDecker/corectron-reproduction-agent-trace](https://huggingface.co/datasets/KaiDecker/corectron-reproduction-agent-trace) |
 | Agent | OpenAI Codex. Exact model label and prior-reproduction answer to be supplied by the participant for the form. |
 | Participant involvement | Selected the paper and official claim, specified the experimental protocol and publication scope, and set the zero-spend and Modal conditions. |
 
@@ -15,4 +18,4 @@ CoRectron-L achieved 41.42% of tuned ONS regret and 41.23% of tuned projected OG
 
 The organizer requires a public Space with code, environment, results, run logs, verdict and a Hub trace dataset. The public rules still showed the form and exact starter layout as TBD on December 1. Modal evidence depends on a real run with confirmed credit coverage. The Best RL Environment entry is deferred until the GenPQR experiment finishes. [Official claim](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers#2603.20826) · [Official rules](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/README) · [Modal preparation](MODAL_REPRODUCTION.md) · [RL feasibility](RL_ENV_FEASIBILITY.md)
 
-The GitHub release and both downloadable bundles are public. Hugging Face uploads are pending because the local HTTPS connection failed certificate verification and the browser bridge could not open a tab. [GitHub release and downloads](https://github.com/KaiDecker/corectron-reproduction/releases/tag/v1.0.0)
+The Space evidence and Agent Trace Dataset were published from the GitHub v1.0.0 upload bundles. This worksheet adds the verified destinations and current submission status. [GitHub release and downloads](https://github.com/KaiDecker/corectron-reproduction/releases/tag/v1.0.0)
