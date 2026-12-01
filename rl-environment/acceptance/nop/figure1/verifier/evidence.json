@@ -1,0 +1,11 @@
+{
+  "task": "figure1",
+  "status": "rejected",
+  "reason": "Missing or oversized response to design",
+  "reward": 0,
+  "elapsed_seconds": 0.18136409999988246,
+  "verifier_cpu_seconds": 0.7217149999999999,
+  "candidate_cpu_seconds": 0.17901399999999998,
+  "verifier_peak_rss_kib": 97664,
+  "candidate_peak_rss_kib": 59916
+}

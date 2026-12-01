@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "id": "086f85ab-2736-47d5-947a-945dfbabec8e",
+    "started_at": "2026-12-01T11:27:51.132405",
+    "updated_at": "2026-12-01T11:29:38.090739",
+    "finished_at": "2026-12-01T11:29:38.090739",
+    "n_total_trials": 3,
+    "stats": {
+        "n_completed_trials": 3,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__tasks": {
+                "n_trials": 3,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "implement-corectron-l__NUTpSVX",
+                            "implement-ons__NuDfFnj",
+                            "reproduce-figure1__Dogx5Jj"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

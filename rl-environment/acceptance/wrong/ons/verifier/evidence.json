@@ -1,0 +1,11 @@
+{
+  "task": "ons",
+  "status": "rejected",
+  "reason": "ONS update disagrees with the independent solve",
+  "reward": 0,
+  "elapsed_seconds": 0.7570984940000471,
+  "verifier_cpu_seconds": 0.7695719999999999,
+  "candidate_cpu_seconds": 0.747803,
+  "verifier_peak_rss_kib": 98696,
+  "candidate_peak_rss_kib": 97200
+}

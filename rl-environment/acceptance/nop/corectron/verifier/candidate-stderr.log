@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/tmplrimxeyp/bridge.py", line 59, in <module>
+    main()
+  File "/tmp/tmplrimxeyp/bridge.py", line 45, in main
+    learner.update(np.array(message["gradient"], dtype=float))
+  File "/tmp/tmplrimxeyp/policy.py", line 14, in update
+    raise NotImplementedError("Implement the CoRectron-L update")
+NotImplementedError: Implement the CoRectron-L update

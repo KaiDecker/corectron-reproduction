@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/tmpx_mu91tx/bridge.py", line 59, in <module>
+    main()
+  File "/tmp/tmpx_mu91tx/bridge.py", line 45, in main
+    learner.update(np.array(message["gradient"], dtype=float))
+  File "/tmp/tmpx_mu91tx/policy.py", line 23, in update
+    raise NotImplementedError("Implement the ONS update")
+NotImplementedError: Implement the ONS update

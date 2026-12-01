@@ -1,0 +1,9 @@
+# Reproduce Figure 1
+
+Complete the CoRectron-L and ONS updates, `project`, `design` and `summarize` in `/app/submission/policy.py`. Use the supplied projected OGD. The verifier executes your code over all 210 fixed-seed runs and calls your analysis with the measured rows. It also supplies independent action streams and alternative result tables.
+
+`design()` returns `methods` in order `["CoRectron-L", "ONS", "OGD"]`, `coefficients` `[0.001, 0.01, 0.1, 1, 10, 100, 1000]`, `seeds` 0 through 9, `rounds=10000`, `n=p=10`, `m=5`, `feedback="optimal-action"`. Each result row includes `method`, `coefficient`, `seed`, `rounds` and `final_regret`.
+
+`summarize(rows)` returns `{"methods": {...}, "ratios": {"ONS": ..., "OGD": ...}, "verdict": ...}`. Each method has `grid`, ordered by increasing coefficient, and `best`. Each grid entry and `best` contain `coefficient`, `mean`, and `ci95` as `[lower, upper]`. For every method and coefficient compute the arithmetic mean and two-sided 95% Student-t interval using sample standard deviation and `df=n_seeds-1`. Select the smallest mean per method with the smaller coefficient resolving an exact tie. Each ratio divides the best CoRectron-L mean by the respective best baseline mean. Use `Falsified` if either ratio exceeds 0.6 or the selected CoRectron-L and ONS intervals overlap. Use `Verified` if both ratios are strictly below 0.5 and the intervals are disjoint. Otherwise use `Inconclusive`. Compute this rule from the rows provided. The report is produced as a verifier artifact.
+
+Read `/app/paper-notes.md` for the paper citation, equations and interface. Work in `/app/submission/policy.py`. The grading runner imports this file and provides `contract`, NumPy and SciPy. Every policy instance begins at zero. A policy update receives only the lifted action residual.

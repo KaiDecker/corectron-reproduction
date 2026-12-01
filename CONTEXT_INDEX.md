@@ -11,3 +11,4 @@
 - [End-to-end runner](reproduce.py), [release verifier](verify_release.py), [clean-environment log](results/release-check.log), and [license review](THIRD_PARTY_NOTICES.md).
 - [Competition worksheet](SUBMISSION.md), [Modal preparation](MODAL_REPRODUCTION.md), and [RL environment feasibility](RL_ENV_FEASIBILITY.md).
 - [Publication handoff](work/publication-handoff.md) and [public release](https://github.com/KaiDecker/corectron-reproduction/releases/tag/v1.0.0).
+- [Harbor benchmark](rl-environment/README.md), [local acceptance logs](rl-environment/acceptance/README.md), [trial measurements](rl-environment/acceptance/trials.csv), and [Best RL Environment submission](rl-environment/SUBMISSION.md).

@@ -1,0 +1,1 @@
+figure1: rejected, reward=0

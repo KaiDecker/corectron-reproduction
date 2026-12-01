@@ -1,0 +1,11 @@
+{
+  "task": "corectron",
+  "status": "rejected",
+  "reason": "Missing or oversized response to update",
+  "reward": 0,
+  "elapsed_seconds": 0.184118079999962,
+  "verifier_cpu_seconds": 0.7563949999999999,
+  "candidate_cpu_seconds": 0.180921,
+  "verifier_peak_rss_kib": 98480,
+  "candidate_peak_rss_kib": 59900
+}

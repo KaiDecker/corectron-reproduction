@@ -1,0 +1,13 @@
+{
+  "task": "figure1",
+  "summary_challenge_cases": 3,
+  "CoRectron-L_active_update_projections": 0,
+  "status": "rejected",
+  "reason": "ONS update disagrees with the independent solve",
+  "reward": 0,
+  "elapsed_seconds": 0.7592559909999181,
+  "verifier_cpu_seconds": 0.756027,
+  "candidate_cpu_seconds": 0.716952,
+  "verifier_peak_rss_kib": 98840,
+  "candidate_peak_rss_kib": 97836
+}

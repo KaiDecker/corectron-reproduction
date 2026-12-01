@@ -1,0 +1,11 @@
+{
+  "task": "ons",
+  "status": "rejected",
+  "reason": "Missing or oversized response to update",
+  "reward": 0,
+  "elapsed_seconds": 0.19003496000004816,
+  "verifier_cpu_seconds": 0.758474,
+  "candidate_cpu_seconds": 0.183743,
+  "verifier_peak_rss_kib": 97492,
+  "candidate_peak_rss_kib": 59884
+}

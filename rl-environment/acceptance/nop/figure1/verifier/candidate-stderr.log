@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/tmp/tmpksepl6ys/bridge.py", line 59, in <module>
+    main()
+  File "/tmp/tmpksepl6ys/bridge.py", line 50, in main
+    result = policy.design()
+             ^^^^^^^^^^^^^^^
+  File "/tmp/tmpksepl6ys/policy.py", line 35, in design
+    raise NotImplementedError("Return the full Figure 1 experiment protocol")
+NotImplementedError: Return the full Figure 1 experiment protocol

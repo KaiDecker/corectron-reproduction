@@ -1,0 +1,30 @@
+schema_version = "1.4"
+artifacts = ["/app/submission/policy.py"]
+
+[task]
+name = "corectron-reproduction/implement-ons"
+description = "Implement and Validate ONS from the CoRectron contextual recommendation paper"
+keywords = ["scientific-reproduction", "online-learning", "optimization"]
+
+[metadata]
+paper = "arXiv:2603.20826v2"
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 1536
+storage_mb = 4096
+gpus = 0
+
+[verifier]
+timeout_sec = 90.0
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 1
+memory_mb = 1536
+storage_mb = 4096
+gpus = 0

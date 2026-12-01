@@ -1,0 +1,21 @@
+{
+  "task": "figure1",
+  "summary_challenge_cases": 3,
+  "CoRectron-L_active_update_projections": 0,
+  "ONS_active_update_projections": 17,
+  "OGD_active_update_projections": 0,
+  "standalone_active_projections": 3,
+  "held_out": {
+    "episodes": 42,
+    "rounds": 160,
+    "action_agreement": 1.0
+  },
+  "status": "rejected",
+  "reason": "Fixed-seed regret differs from the archived run",
+  "reward": 0,
+  "elapsed_seconds": 155.09138687499996,
+  "verifier_cpu_seconds": 19.180231,
+  "candidate_cpu_seconds": 135.638111,
+  "verifier_peak_rss_kib": 106956,
+  "candidate_peak_rss_kib": 102688
+}

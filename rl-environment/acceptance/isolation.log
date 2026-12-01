@@ -1,0 +1,6 @@
+NAMES                                                    NETWORKS
+reproduce-figure1__ahqrs2u__env-main-1                   none
+reproduce-figure1__uqnjfjb__verifier__trial-main-1       none
+Verifier mode=none, memory limit=1610612736 bytes, CPU quota=1000000000 nanocpus
+lo
+Candidate UID denied access to tests and reward directory

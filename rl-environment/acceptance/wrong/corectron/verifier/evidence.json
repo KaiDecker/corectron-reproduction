@@ -1,0 +1,11 @@
+{
+  "task": "corectron",
+  "status": "rejected",
+  "reason": "CoRectron-L update disagrees with the independent solve",
+  "reward": 0,
+  "elapsed_seconds": 0.761750333000009,
+  "verifier_cpu_seconds": 0.765358,
+  "candidate_cpu_seconds": 0.755989,
+  "verifier_peak_rss_kib": 98496,
+  "candidate_peak_rss_kib": 96892
+}

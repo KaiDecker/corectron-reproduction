@@ -1,0 +1,42 @@
+{
+    "schema_version": 1,
+    "id": "d6886094-d7b9-4d9d-94b7-091b2b34b855",
+    "started_at": "2026-12-01T11:29:45.588279",
+    "updated_at": "2026-12-01T11:31:39.586692",
+    "finished_at": "2026-12-01T11:31:39.586692",
+    "n_total_trials": 3,
+    "stats": {
+        "n_completed_trials": 3,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__wrong": {
+                "n_trials": 3,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "implement-corectron-l__amK9EF8",
+                            "implement-ons__zvaxpv6",
+                            "reproduce-figure1__29AQrzq"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

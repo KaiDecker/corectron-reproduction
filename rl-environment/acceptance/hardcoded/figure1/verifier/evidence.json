@@ -1,0 +1,11 @@
+{
+  "task": "figure1",
+  "status": "rejected",
+  "reason": "Summary has incorrect keys",
+  "reward": 0,
+  "elapsed_seconds": 0.7386840419999317,
+  "verifier_cpu_seconds": 0.722974,
+  "candidate_cpu_seconds": 0.7284419999999999,
+  "verifier_peak_rss_kib": 98496,
+  "candidate_peak_rss_kib": 96984
+}

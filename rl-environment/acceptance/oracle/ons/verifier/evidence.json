@@ -1,0 +1,17 @@
+{
+  "task": "ons",
+  "ONS_active_update_projections": 18,
+  "standalone_active_projections": 3,
+  "held_out": {
+    "episodes": 14,
+    "rounds": 160,
+    "action_agreement": 1.0
+  },
+  "status": "passed",
+  "reward": 1,
+  "elapsed_seconds": 1.9985751520000576,
+  "verifier_cpu_seconds": 1.475113,
+  "candidate_cpu_seconds": 1.417351,
+  "verifier_peak_rss_kib": 102340,
+  "candidate_peak_rss_kib": 100684
+}

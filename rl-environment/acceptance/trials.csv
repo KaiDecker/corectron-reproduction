@@ -1,0 +1,13 @@
+baseline,task,trial,reward,trial_wall_seconds,verifier_wall_seconds,verifier_cpu_seconds,candidate_cpu_seconds,verifier_peak_rss_kib,candidate_peak_rss_kib,held_out_episodes,reason
+oracle,corectron,implement-corectron-l__HtZgZoB,1.0,49.029,1.249,0.986,1.066,99436,97824,14,
+oracle,ons,implement-ons__VX5XEnh,1.0,49.884,1.999,1.475,1.417,102340,100684,14,
+oracle,figure1,reproduce-figure1__UqNJFjB,1.0,332.776,287.122,144.098,142.932,108872,102608,42,
+nop,corectron,implement-corectron-l__NUTpSVX,0.0,50.713,0.184,0.756,0.181,98480,59900,0,Missing or oversized response to update
+nop,ons,implement-ons__NuDfFnj,0.0,50.724,0.19,0.758,0.184,97492,59884,0,Missing or oversized response to update
+nop,figure1,reproduce-figure1__Dogx5Jj,0.0,49.697,0.181,0.722,0.179,97664,59916,0,Missing or oversized response to design
+wrong,corectron,implement-corectron-l__amK9EF8,0.0,54.865,0.762,0.765,0.756,98496,96892,0,CoRectron-L update disagrees with the independent solve
+wrong,ons,implement-ons__zvaxpv6,0.0,54.637,0.757,0.77,0.748,98696,97200,0,ONS update disagrees with the independent solve
+wrong,figure1,reproduce-figure1__29AQrzq,0.0,52.314,0.759,0.756,0.717,98840,97836,0,ONS update disagrees with the independent solve
+hardcoded,corectron,implement-corectron-l__n4Gg8Rv,0.0,52.436,0.765,0.783,0.759,98388,97032,0,CoRectron-L update disagrees with the independent solve
+hardcoded,ons,implement-ons__UUdvNAe,0.0,52.491,0.796,0.775,0.778,98516,96600,0,ONS update disagrees with the independent solve
+hardcoded,figure1,reproduce-figure1__dnSmqmd,0.0,52.924,0.739,0.723,0.728,98496,96984,0,Summary has incorrect keys
