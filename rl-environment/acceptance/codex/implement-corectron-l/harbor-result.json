@@ -1,0 +1,20 @@
+{
+  "task": "implement-corectron-l",
+  "trial": "implement-corectron-l__nyTJifU",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "started_at": "2026-12-01T04:13:29.232734Z",
+  "finished_at": "2026-12-01T04:15:27.579817Z",
+  "reward": 1.0,
+  "reward_valid": true,
+  "verifier_environment_mode": "separate",
+  "trial_wall_seconds": 118.347,
+  "agent_wall_seconds": 62.202,
+  "verifier_wall_seconds": 20.875,
+  "input_tokens": 71834,
+  "cached_input_tokens": 37504,
+  "output_tokens": 1306,
+  "harbor_cost_usd": null,
+  "exception_type": null,
+  "candidate_sha256": "d2cf9e00a14e7f8f569396e015b2955362be3daad6e31a5db6a1a3b4cc31a946"
+}

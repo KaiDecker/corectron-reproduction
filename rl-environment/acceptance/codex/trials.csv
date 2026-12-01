@@ -1,0 +1,4 @@
+task,trial,model,reasoning_effort,started_at,finished_at,reward,reward_valid,verifier_environment_mode,trial_wall_seconds,agent_wall_seconds,verifier_wall_seconds,input_tokens,cached_input_tokens,output_tokens,harbor_cost_usd,exception_type
+implement-corectron-l,implement-corectron-l__nyTJifU,gpt-6.2-sol,high,2026-12-01T04:13:29.232734Z,2026-12-01T04:15:27.579817Z,1.0,True,separate,118.347,62.202,20.875,71834,37504,1306,,
+implement-ons,implement-ons__aiW7NgT,gpt-6.2-sol,high,2026-12-01T04:14:41.617774Z,2026-12-01T04:17:21.963964Z,1.0,True,separate,160.346,113.122,20.714,114040,106112,3656,,
+reproduce-figure1,reproduce-figure1__mEktThA,gpt-6.2-sol,high,2026-12-01T04:14:41.674389Z,2026-12-01T04:25:33.762779Z,1.0,True,separate,652.088,287.733,337.849,187530,163328,10315,,

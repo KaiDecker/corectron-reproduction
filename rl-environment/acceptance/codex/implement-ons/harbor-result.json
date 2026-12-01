@@ -1,0 +1,20 @@
+{
+  "task": "implement-ons",
+  "trial": "implement-ons__aiW7NgT",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "started_at": "2026-12-01T04:14:41.617774Z",
+  "finished_at": "2026-12-01T04:17:21.963964Z",
+  "reward": 1.0,
+  "reward_valid": true,
+  "verifier_environment_mode": "separate",
+  "trial_wall_seconds": 160.346,
+  "agent_wall_seconds": 113.122,
+  "verifier_wall_seconds": 20.714,
+  "input_tokens": 114040,
+  "cached_input_tokens": 106112,
+  "output_tokens": 3656,
+  "harbor_cost_usd": null,
+  "exception_type": null,
+  "candidate_sha256": "0d4cef604cfb90edfd69a1a4f3b72c20f6c30d545497b6bc4d460e5638cf5fdc"
+}

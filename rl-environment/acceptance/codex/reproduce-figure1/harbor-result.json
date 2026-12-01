@@ -1,0 +1,20 @@
+{
+  "task": "reproduce-figure1",
+  "trial": "reproduce-figure1__mEktThA",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "started_at": "2026-12-01T04:14:41.674389Z",
+  "finished_at": "2026-12-01T04:25:33.762779Z",
+  "reward": 1.0,
+  "reward_valid": true,
+  "verifier_environment_mode": "separate",
+  "trial_wall_seconds": 652.088,
+  "agent_wall_seconds": 287.733,
+  "verifier_wall_seconds": 337.849,
+  "input_tokens": 187530,
+  "cached_input_tokens": 163328,
+  "output_tokens": 10315,
+  "harbor_cost_usd": null,
+  "exception_type": null,
+  "candidate_sha256": "80f9a62257fdb9c385b386deb92666a65c741dbff62cc21fd7d23ec63f1e65a7"
+}

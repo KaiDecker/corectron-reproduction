@@ -1,0 +1,42 @@
+{"event": "thread.started"}
+{"event": "item.completed", "item_type": "error"}
+{"event": "item.completed", "item_type": "error"}
+{"event": "item.completed", "item_type": "error"}
+{"event": "turn.started"}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "agent_message"}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "agent_message"}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "agent_message"}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "agent_message"}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "agent_message"}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 0}
+{"event": "item.completed", "item_type": "reasoning"}
+{"event": "item.completed", "item_type": "agent_message"}
+{"event": "item.started"}
+{"event": "item.completed", "item_type": "command_execution", "exit_code": 127}
+{"event": "item.completed", "item_type": "agent_message"}
+{"event": "turn.completed", "usage": {"input_tokens": 187530, "cached_input_tokens": 163328, "cache_write_input_tokens": 0, "output_tokens": 10315, "reasoning_output_tokens": 3006}}
